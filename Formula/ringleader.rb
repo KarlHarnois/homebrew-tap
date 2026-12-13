@@ -1,13 +1,13 @@
 class Ringleader < Formula
   desc "Tmux session manager for AI coding agents"
   homepage "https://github.com/KarlHarnois/ringleader"
-  url "https://github.com/KarlHarnois/ringleader/archive/refs/tags/v0.16.0.tar.gz"
-  sha256 "ad548ed63bff4a4d8c17a6dd770f8d0803e3beb67dd1483973c2a4f2b1220bdb"
+  url "https://github.com/KarlHarnois/ringleader/archive/refs/tags/v0.16.1.tar.gz"
+  sha256 "16a67890a84bcf89927ce883c74d02e45b24bcc7431560f72fe01ddd67368751"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/KarlHarnois/homebrew-tap/releases/download/ringleader-0.16.0"
-    sha256 arm64_sequoia: "d39978a2a483468e5cfe26fca8b328dc0b9a67eb4a64b9224cf8e63ff57509f8"
+    root_url "https://github.com/KarlHarnois/homebrew-tap/releases/download/ringleader-0.16.1"
+    sha256 arm64_sequoia: "0a1b05b2ccf609a09f3f8b58e168edeaa5d1f6fc3bfbaf2a5bb3fcf0005d29cf"
   end
 
   PINNED_TOOLS = {
